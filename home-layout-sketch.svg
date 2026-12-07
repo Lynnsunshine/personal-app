@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+  <rect width="1440" height="920" fill="#f2f4f7"/>
+  <text x="56" y="42" fill="#687385" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">首页布局草图 · 桌面浏览器</text>
+  <rect x="55" y="68" width="1330" height="805" rx="18" fill="#fff" stroke="#dfe3e8"/>
+  <path d="M73 68h220v805H73a18 18 0 0 1-18-18V86a18 18 0 0 1 18-18" fill="#fff"/>
+  <line x1="293" y1="68" x2="293" y2="873" stroke="#e8ebef"/>
+  <text x="82" y="116" fill="#202733" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="17" font-weight="700">日常工作台</text>
+  <text x="82" y="139" fill="#8a93a0" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">仅本机使用</text>
+  <rect x="72" y="165" width="202" height="43" rx="9" fill="#edf2ff"/>
+  <text x="91" y="193" fill="#3156a8" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14" font-weight="600">⌂　首页总览</text>
+  <text x="91" y="248" fill="#566170" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">☑　今日计划</text>
+  <text x="91" y="300" fill="#929aa5" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11" letter-spacing="1">我的模块</text>
+  <text x="91" y="341" fill="#566170" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">✳　AI 学习</text>
+  <text x="91" y="389" fill="#566170" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">⌕　科研工作</text>
+  <text x="91" y="437" fill="#566170" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">◷　健身计划</text>
+  <text x="331" y="124" fill="#202733" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="26" font-weight="700">今天</text>
+  <text x="331" y="151" fill="#7b8491" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">星期一 · 12 月 7 日</text>
+  <rect x="1210" y="101" width="145" height="42" rx="9" fill="#3156a8"/>
+  <text x="1234" y="127" fill="#fff" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" font-weight="600">＋ 添加计划</text>
+  <rect x="331" y="182" width="595" height="340" rx="12" fill="#fff" stroke="#e7eaee"/>
+  <text x="354" y="218" fill="#202733" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="16" font-weight="700">今日计划</text>
+  <text x="456" y="218" fill="#828b98" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">2 项待办</text>
+  <line x1="354" y1="239" x2="903" y2="239" stroke="#f0f1f3"/>
+  <g fill="none" stroke="#b8c0ca"><rect x="356" y="262" width="16" height="16" rx="5"/><rect x="356" y="323" width="16" height="16" rx="5"/><rect x="356" y="384" width="16" height="16" rx="5"/></g>
+  <text x="387" y="276" fill="#28313d" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" font-weight="600">整理本周实验数据</text>
+  <text x="387" y="296" fill="#87909c" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">科研工作 · 上午</text>
+  <text x="387" y="337" fill="#28313d" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" font-weight="600">完成 AI 课程一节</text>
+  <text x="387" y="357" fill="#87909c" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">AI 学习 · 下午</text>
+  <text x="387" y="398" fill="#28313d" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" font-weight="600">力量训练</text>
+  <text x="387" y="418" fill="#87909c" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">健身计划 · 晚间</text>
+  <line x1="354" y1="444" x2="903" y2="444" stroke="#f0f1f3"/>
+  <text x="354" y="475" fill="#536da8" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">查看全部今日计划 →</text>
+  <rect x="946" y="182" width="409" height="340" rx="12" fill="#fff" stroke="#e7eaee"/>
+  <text x="970" y="218" fill="#202733" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="16" font-weight="700">快速备忘</text>
+  <line x1="970" y1="239" x2="1331" y2="239" stroke="#f0f1f3"/>
+  <text x="970" y="274" fill="#87909c" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">09:30</text>
+  <text x="1026" y="274" fill="#384250" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">给导师发实验进展</text>
+  <line x1="970" y1="292" x2="1331" y2="292" stroke="#f0f1f3"/>
+  <text x="970" y="324" fill="#87909c" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">无时间</text>
+  <text x="1026" y="324" fill="#384250" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">补充采购清单</text>
+  <rect x="970" y="354" width="361" height="44" rx="8" fill="#fff" stroke="#cbd1d9" stroke-dasharray="5 4"/>
+  <text x="987" y="381" fill="#9aa2ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">＋ 写一条备忘…</text>
+  <rect x="331" y="542" width="1024" height="293" rx="12" fill="#fff" stroke="#e7eaee"/>
+  <text x="354" y="579" fill="#202733" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="16" font-weight="700">模块近况</text>
+  <rect x="354" y="601" width="310" height="200" rx="10" fill="#fafbfc" stroke="#edf0f3"/>
+  <rect x="681" y="601" width="310" height="200" rx="10" fill="#fafbfc" stroke="#edf0f3"/>
+  <rect x="1008" y="601" width="323" height="200" rx="10" fill="#fafbfc" stroke="#edf0f3"/>
+  <text x="373" y="630" fill="#546da9" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">AI 学习</text>
+  <text x="373" y="665" fill="#28313d" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" font-weight="600">正在学习：机器学习基础</text>
+  <text x="373" y="693" fill="#747e8b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">课程进度 6 / 10 节</text>
+  <text x="373" y="716" fill="#747e8b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">待复习 3 条笔记</text>
+  <text x="700" y="630" fill="#546da9" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">科研工作</text>
+  <text x="700" y="665" fill="#28313d" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" font-weight="600">进行中的项目：课题 A</text>
+  <text x="700" y="693" fill="#747e8b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">下一步：完成数据整理</text>
+  <text x="700" y="716" fill="#747e8b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">最近记录：实验观察</text>
+  <text x="1027" y="630" fill="#546da9" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">健身计划</text>
+  <text x="1027" y="665" fill="#28313d" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" font-weight="600">本周已训练 2 次</text>
+  <text x="1027" y="693" fill="#747e8b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">今日安排：力量训练</text>
+  <text x="1027" y="716" fill="#747e8b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">最近一次：下肢</text>
+  <text x="331" y="857" fill="#8a93a0" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11">示意数据，仅用于讨论布局</text>
+</svg>
